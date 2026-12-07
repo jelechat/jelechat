@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/divider.png" alt="" width="100%" />
+  <img src="assets/divider.png" alt="" width="100%" height="4" />
 </p>
 
 ### Featured Work
@@ -48,7 +48,7 @@
 </table>
 
 <p align="center">
-  <img src="assets/divider.png" alt="" width="100%" />
+  <img src="assets/divider.png" alt="" width="100%" height="4" />
 </p>
 
 ### Stack
